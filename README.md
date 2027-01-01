@@ -71,6 +71,6 @@ The photos come from Wikimedia Commons and keep their own licences (CC BY-SA 4.0
 
 ## Licence
 
-No licence has been chosen yet for the page text and the build script. The photos keep the licences listed above, and our crops of the CC BY-SA photos are under the same licences.
+The page text and the build script are under the [MIT License](LICENSE). The photos keep the licences listed above, and our crops of the CC BY-SA photos are under the same licences.
 
 <sub>Made by [Gwijebi](https://wndi1130-dot.github.io/).</sub>
